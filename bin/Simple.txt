@@ -1,0 +1,21 @@
+
+
+import java.awt.*;
+import java.applet.*;
+Simple class extends Applet {
+    
+    public void paint(Graphics g) {
+        g.drawString("Hello, World!", 60, 30);
+    }
+    
+}
+
+<html>
+<head>
+</head>
+<body>
+<applet code="Simple.class" width="300" height="50">
+</applet>
+</body>
+</html>
+
